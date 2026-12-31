@@ -6,7 +6,7 @@ Senior Business Analyst (Data & Automation) at AstraZeneca Egypt, with 11 years 
 
 ## Note on the data
 
-Every dashboard in this repository is rebuilt on synthetic data. The real data behind these projects is confidential, so no figures, customer names, products or company identifiers from the original reports appear here. The layouts, logic and measures follow the originals. The numbers are invented.
+The real data behind these projects is confidential. Any dashboard image added to this repository is rebuilt on synthetic data: the layout, logic and measures follow the original, and the numbers are invented. No figures, customer names, products or company identifiers from the real reports appear here.
 
 ## What I work with
 
